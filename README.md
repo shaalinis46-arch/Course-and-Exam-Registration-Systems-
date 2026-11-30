@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-## Reg No: 212225040200
-## Name: LINGARAJ B
-## Date: 01-09-2026
+## Reg No: 212225220092
+## Name: SHAALINI S
+## Date: 30/11/2026
 
 
 # AIM:
